@@ -80,6 +80,10 @@ a {
     letter-spacing: 2px;
     color: var(--primary-color);
     font-weight: 600;
+    white-space: nowrap;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 
 .nav-menu {
@@ -155,7 +159,7 @@ a {
     display: flex;
     align-items: center;
     justify-content: center;
-    background-image: url('image/hero2.jpg');
+    background-image: url('image/hero111.png');
     background-size: cover;
     background-position: center center;
     background-repeat: no-repeat;
@@ -1212,7 +1216,26 @@ a {
     }
 }
 
+@media (max-width: 900px) {
+    .logo h1 {
+        font-size: 1.3rem;
+        letter-spacing: 1.5px;
+    }
+}
+
+@media (max-width: 640px) {
+    .logo h1 {
+        font-size: 1.05rem;
+        letter-spacing: 0.8px;
+    }
+}
+
 @media (max-width: 768px) {
+    .logo h1 {
+        font-size: 1.1rem;
+        letter-spacing: 1px;
+    }
+
     .hamburger {
         display: flex;
     }
@@ -1319,6 +1342,11 @@ a {
 }
 
 @media (max-width: 480px) {
+    .logo h1 {
+        font-size: 0.95rem;
+        letter-spacing: 0.5px;
+    }
+
     .hero-title {
         font-size: 2rem;
     }
@@ -1329,10 +1357,6 @@ a {
 
     .btn {
         width: 100%;
-    }
-
-    .logo h1 {
-        font-size: 1.2rem;
     }
 
     .section-title {
